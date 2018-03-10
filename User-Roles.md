@@ -18,5 +18,3 @@
 - занятость
 - роль в проекте
 - прочие
-
-- [ ] this is an incomplete item
